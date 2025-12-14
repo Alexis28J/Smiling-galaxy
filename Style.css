@@ -1,0 +1,4 @@
+body{
+    margin: 0; /* Rimuove i margini di default del body */
+    overflow: hidden; /* Impedisce la comparsa delle barre di scorrimento */
+}
